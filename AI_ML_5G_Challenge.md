@@ -22,8 +22,18 @@
 
 - [BYOC: Build your own Closed loop](AI_ML_5G_Challenge/2022/Challenge_1)
 - [Classification of Home Network Users to Improve User Experience](AI_ML_5G_Challenge/2022/Challenge_2)
-- [Challenge 3](AI_ML_5G_Challenge/2022/Challenge_3)
-- ...
+- [Depth Map Estimation in 6G mmWave systems](AI_ML_5G_Challenge/2022/Challenge_3)
+- [Federated Traffic Prediction for 5G and Beyond](AI_ML_5G_Challenge/2022/Challenge_3)
+- [Graph Neural Networking Challenge 2022: Improving Network Digital Twins through Data-centric AI](AI_ML_5G_Challenge/2022/Challenge_3)
+- [I/Q-based Beam Classification with the DeepBeam Dataset](AI_ML_5G_Challenge/2022/Challenge_3)
+- [Location Estimation Using RSSI of Wireless LAN in NLoS Environment](AI_ML_5G_Challenge/2022/Challenge_3)
+- [Machine Learning for Throughput Prediction in Coordinated IEEE 802.11be Wi-Fi networks](AI_ML_5G_Challenge/2022/Challenge_3)
+- [Multi Modal Beam Prediction Challenge 2022: Towards Generalization](AI_ML_5G_Challenge/2022/Challenge_3)
+- [Network failure prediction on CNFs 5GC with Linux eBPF](AI_ML_5G_Challenge/2022/Challenge_3)
+- [Next-Gen WiFi Throughput Prediction Challenge](AI_ML_5G_Challenge/2022/Challenge_3)
+- [Non-linear Power Amplifier Behavioral Modeling to achieve higher energy efficiency in 5G RAN](AI_ML_5G_Challenge/2022/Challenge_3)
+- ["Slidin' videos": Slide Transition Detection and Title Extraction in Lecture Videos](AI_ML_5G_Challenge/2022/Challenge_3)
+- [Synthetic Observability Data Generation using GANs](AI_ML_5G_Challenge/2022/Challenge_3)
 </details>
 
 <details>
