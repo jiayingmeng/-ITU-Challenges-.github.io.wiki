@@ -20,9 +20,9 @@
 <details>
 <summary>2022</summary>
 
-- [Challenge 1](AI_ML_5G_Challenge/2022/Challenge_1)
-- [Challenge 2](AI_ML_5G_Challenge/Year_2023/Challenge_2)
-- [Challenge 3](AI_ML_5G_Challenge/Year_2023/Challenge_3)
+- [BYOC: Build your own Closed loop](AI_ML_5G_Challenge/2022/Challenge_1)
+- [Classification of Home Network Users to Improve User Experience](AI_ML_5G_Challenge/2022/Challenge_2)
+- [Challenge 3](AI_ML_5G_Challenge/2022/Challenge_3)
 - ...
 </details>
 
