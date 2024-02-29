@@ -1,9 +1,27 @@
 <details>
-<summary>Select a Challenge:</summary>
+<summary>Year 2022</summary>
 
-- [AI/ML 5G Challenge](AI/ML_5G_Challenge)
-- [GeoAI Challenge](GeoAI_Challenge)
-- [TinyML Challenge](TinyML_Challenge)
-- [AI for Fusion Energy Challenge](AI_for_Fusion_Energy_Challenge)
-
+- [Challenge 1](AI_ML_5G_Challenge/Year_2022/Challenge_1)
+- [Challenge 2](AI_ML_5G_Challenge/Year_2022/Challenge_2)
+- [Challenge 3](AI_ML_5G_Challenge/Year_2022/Challenge_3)
+- ...
 </details>
+
+<details>
+<summary>Year 2023</summary>
+
+- [Challenge 1](AI_ML_5G_Challenge/Year_2023/Challenge_1)
+- [Challenge 2](AI_ML_5G_Challenge/Year_2023/Challenge_2)
+- [Challenge 3](AI_ML_5G_Challenge/Year_2023/Challenge_3)
+- ...
+</details>
+
+<details>
+<summary>Year 2024</summary>
+
+- [Challenge 1](AI_ML_5G_Challenge/Year_2024/Challenge_1)
+- [Challenge 2](AI_ML_5G_Challenge/Year_2024/Challenge_2)
+- [Challenge 3](AI_ML_5G_Challenge/Year_2024/Challenge_3)
+- ...
+</details>
+
