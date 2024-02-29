@@ -18,7 +18,7 @@
 </details>
 
 <details>
-<summary>Year 2023</summary>
+<summary>2022</summary>
 
 - [Challenge 1](AI_ML_5G_Challenge/2022/Challenge_1)
 - [Challenge 2](AI_ML_5G_Challenge/Year_2023/Challenge_2)
