@@ -14,7 +14,7 @@
 - [Multi Modal V2V Beam Prediction Challenge 2023](AI_ML_5G_Challenge/Year_2022/Challenge_3)
 - [3D Location Estimation Using RSSI of Wireless LAN](AI_ML_5G_Challenge/Year_2022/Challenge_3)
 - [Build-a-thon 2023](AI_ML_5G_Challenge/Year_2022/Challenge_3)
-- [Intrusion and Vulnerability Detection in Software-Defined Networks (SDN)](AI_ML_5G_Challenge/Year_2022/Challenge_3)
+
 </details>
 
 <details>
