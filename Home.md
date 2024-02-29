@@ -1,8 +1,9 @@
 # Welcome to the -ITU-Challenges-.github.io wiki!
-- [AI/ML 5G Challenge](AI/ML 5G Challenge)
-- [GeoAI Challenge](GeoAI Challenge)
-- [TinyML Challenge](TinyML Challenge)
-- [AI for Fusion Energy Challenge](AI for Fusion Energy Challenge)
+- [AI/ML 5G Challenge](AI/ML_5G_Challenge)
+- [GeoAI Challenge](GeoAI_Challenge)
+- [TinyML Challenge](TinyML_Challenge)
+- [AI for Fusion Energy Challenge](AI_for_Fusion_Energy_Challenge)
+
 
 
 # Main Page
