@@ -1,11 +1,7 @@
 <details>
 <summary>2023</summary>
-- [AI/ML for 5G-Energy Consumption Modelling](AI_ML_5G_Challenge/2023/Challenge_1)
-- [Depth Map Estimation in 6G mmWave systems](AI_ML_5G_Challenge/2023/Challenge_2)
-- [Fault Impact Analysis: Towards Service-Oriented Network Operation & Maintenance](AI_ML_5G_Challenge/2023/Challenge_3)
-- ...
 
-</details>
+
 
 - [AI/ML for 5G-Energy Consumption Modelling](AI_ML_5G_Challenge/2023/Challenge_1)
 - [Depth Map Estimation in 6G mmWave systems](AI_ML_5G_Challenge/2023/Challenge_2)
