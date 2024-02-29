@@ -1,9 +1,9 @@
 <details>
 <summary>2023</summary>
 
-- [Challen](AI_ML_5G_Challenge/Year_2022/Challenge_1)
-- [Challenge 2](AI_ML_5G_Challenge/Year_2022/Challenge_2)
-- [Challenge 3](AI_ML_5G_Challenge/Year_2022/Challenge_3)
+- [AI/ML for 5G-Energy Consumption Modelling](AI_ML_5G_Challenge/Year_2022/Challenge_1)
+- [Depth Map Estimation in 6G mmWave systems](AI_ML_5G_Challenge/Year_2022/Challenge_2)
+- [Fault Impact Analysis: Towards Service-Oriented Network Operation & Maintenance](AI_ML_5G_Challenge/Year_2022/Challenge_3)
 - ...
 </details>
 
