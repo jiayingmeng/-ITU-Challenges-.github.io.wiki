@@ -75,9 +75,9 @@
 - [Out of Service(OOS) Alarm Prediction of 4/5G Network Base Station ](AI_ML_5G_Challenge/2020/Challenge_3)
 - [Privacy Preserving AI/ML in 5G networks for healthcare applications](AI_ML_5G_Challenge/2020/Challenge_3)
 - [Using Weather Info for Radio Link Failure Prediction Challenge](AI_ML_5G_Challenge/2020/Challenge_3)
-- [Shared Experience Using 5G+AI (3D Augmented + Virtual Reality)(AI_ML_5G_Challenge/2020/Challenge_3)
+- [Shared Experience Using 5G+AI (3D Augmented + Virtual Reality)](AI_ML_5G_Challenge/2020/Challenge_3)
 - [Traffic recognition and long-term traffic forecasting based on AI algorithms and metadata for 5G/IMT-2020 and beyond](AI_ML_5G_Challenge/2020/Challenge_3)
-- [Graph Neural Networking Challenge(AI_ML_5G_Challenge/2020/Challenge_3)
+- [Graph Neural Networking Challenge](AI_ML_5G_Challenge/2020/Challenge_3)
 - [Improving experience and enhancing immersiveness of Video conferencing and collaboration](AI_ML_5G_Challenge/2020/Challenge_3)
 - [5G+ML/AI (Dynamic Spectrum Access)](AI_ML_5G_Challenge/2020/Challenge_3)
 </details>
