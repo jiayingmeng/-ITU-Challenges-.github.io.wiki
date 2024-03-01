@@ -14,5 +14,5 @@
 - [Cropland mapping with satellite imagery](GeoAI_Challenge/2022/Challenge_1)
 - [Location Mention Recognition from Social Media Crisis-related Text](GeoAI_Challenge/2022/Challenge_2)
 - [School mapping with big data](GeoAI_Challenge/2022/Challenge_3)
-- ...
+
 </details>
