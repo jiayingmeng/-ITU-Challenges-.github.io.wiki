@@ -5,7 +5,7 @@
 
 </details>
 
-<details>
+
 
 <details>
 <summary>2023</summary>
@@ -15,7 +15,7 @@
 - [Scalable and High-Performance TinyML Solutions for Wildlife Monitoring](GeoAI_Challenge/2023/Challenge_3)
 </details>
 
-<details>
+
 
 <details>
 <summary>2022</summary>
@@ -24,4 +24,3 @@
 
 </details>
 
-<details>
