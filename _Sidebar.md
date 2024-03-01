@@ -1,2 +1,0 @@
-# tinyML Challenge
-# GeoAI Challenge
