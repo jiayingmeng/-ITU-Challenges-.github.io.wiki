@@ -59,8 +59,25 @@
 <details>
 <summary>2020</summary>
 
-- [Challenge 1](AI_ML_5G_Challenge/Year_2024/Challenge_1)
-- [Challenge 2](AI_ML_5G_Challenge/Year_2024/Challenge_2)
-- [Challenge 3](AI_ML_5G_Challenge/Year_2024/Challenge_3)
-- ...
+- [5G+AI (Smart Transportation)](AI_ML_5G_Challenge/2020/Challenge_1)
+- [5G+AI+AR (Zhejiang Division)](AI_ML_5G_Challenge/2020/Challenge_2)
+- [Analysis on route information failure in IP core networks by NFV-based test environment](AI_ML_5G_Challenge/2020/Challenge_3)
+- [Compression of Deep Learning models](AI_ML_5G_Challenge/2020/Challenge_3)
+- [Demonstration of MLFO capabilities via reference implementations](AI_ML_5G_Challenge/2020/Challenge_3)
+- [DNN Inference Optimization Challenge](AI_ML_5G_Challenge/2020/Challenge_3)
+- [Energy-Saving Prediction of Base Station Cells in Mobile Communication Network ](AI_ML_5G_Challenge/2020/Challenge_3)
+- [Fault Localization of Loop Network Devices based on MEC Platform](AI_ML_5G_Challenge/2020/Challenge_3)
+- [Improving the capacity of IEEE 802.11 WLANs through machine learning](AI_ML_5G_Challenge/2020/Challenge_3)
+- [ML5G-PHY -Beam-Selection: Machine Learning Applied to the Physical Layer of Millimeter-Wave MIMO Sytems](AI_ML_5G_Challenge/2020/Challenge_3)
+- [ML5G-PHY- Channel Estimation @NCSU: Machine Learning Applied to the Physical Layer of Millimeter-Wave MIMO Systems at North Carolina State University](AI_ML_5G_Challenge/2020/Challenge_3)
+- [Network State Estimation by Analyzing Raw Video Data](AI_ML_5G_Challenge/2020/Challenge_3)
+- [Network topology optimization](AI_ML_5G_Challenge/2020/Challenge_3)
+- [Out of Service(OOS) Alarm Prediction of 4/5G Network Base Station ](AI_ML_5G_Challenge/2020/Challenge_3)
+- [Privacy Preserving AI/ML in 5G networks for healthcare applications](AI_ML_5G_Challenge/2020/Challenge_3)
+- [Using Weather Info for Radio Link Failure Prediction Challenge](AI_ML_5G_Challenge/2020/Challenge_3)
+- [Shared Experience Using 5G+AI (3D Augmented + Virtual Reality)(AI_ML_5G_Challenge/2020/Challenge_3)
+- [Traffic recognition and long-term traffic forecasting based on AI algorithms and metadata for 5G/IMT-2020 and beyond](AI_ML_5G_Challenge/2020/Challenge_3)
+- [Graph Neural Networking Challenge(AI_ML_5G_Challenge/2020/Challenge_3)
+- [Improving experience and enhancing immersiveness of Video conferencing and collaboration](AI_ML_5G_Challenge/2020/Challenge_3)
+- [5G+ML/AI (Dynamic Spectrum Access)](AI_ML_5G_Challenge/2020/Challenge_3)
 </details>
