@@ -39,10 +39,21 @@
 <details>
 <summary>2021</summary>
 
-- [Challenge 1](AI_ML_5G_Challenge/Year_2024/Challenge_1)
-- [Challenge 2](AI_ML_5G_Challenge/Year_2024/Challenge_2)
-- [Challenge 3](AI_ML_5G_Challenge/Year_2024/Challenge_3)
-- ...
+- [Combinatorial Optimization Challenge: Delivery route optimization](AI_ML_5G_Challenge/2021/Challenge_1)
+- [Federated Learning for Spatial Reuse in a multi-BSS (Basic Service Set) scenario](AI_ML_5G_Challenge/2021/Challenge_2)
+- [Forecasting Model for Service Allocation Network Using Traffic Recognition](AI_ML_5G_Challenge/2021/Challenge_3)
+- [Graph Neural Networking Challenge 2021: Creating a Scalable Network Digital Twin](AI_ML_5G_Challenge/2021/Challenge_3)
+- [Lightning-Fast Modulation Classification with Hardware-Efficient Neural Networks](AI_ML_5G_Challenge/2021/Challenge_3)
+- [Location estimation using RSSI of wireless LAN](AI_ML_5G_Challenge/2021/Challenge_3)
+- [ML5G-PHY-Localization: Multidevice localization with mmWave signals in a factory environment](AI_ML_5G_Challenge/2021/Challenge_3)
+- [ML5G-PHY-Reinforcement learning: scheduling and resource allocation](AI_ML_5G_Challenge/2021/Challenge_3)
+- [Network anomaly detection based on logs](AI_ML_5G_Challenge/2021/Challenge_3)
+- [Network failure detection and root cause analysis in 5GC by NFV-based test environment](AI_ML_5G_Challenge/2021/Challenge_3)
+- [Build-a-thon(PoC) Network resource allocation for emergency management based on closed loop analysis](AI_ML_5G_Challenge/2021/Challenge_3)
+- [Radio Link Failure Prediction](AI_ML_5G_Challenge/2021/Challenge_3)
+- [RF-Sensor Based Human Activity Recognition](AI_ML_5G_Challenge/2021/Challenge_3)
+- [WALDO (Wireless Artificial intelligence Location DetectiOn): sensing using mmWave communications and ML.](AI_ML_5G_Challenge/2021/Challenge_3)
+
 </details>
 
 <details>
