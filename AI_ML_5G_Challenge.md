@@ -7,13 +7,13 @@
 - [53. Graph Neural Networking Challenge 2023 - Creating a Network Digital Twin with Real Network Data](https://bnn.upc.edu/challenge/gnnet2023/)
 - [54. Intrusion and Vulnerability Detection in Software-Defined Networks (SDN)](https://challenge.aiforgood.itu.int/match/matchitem/81)
 - [55. Multi-environment automotive QoS prediction](https://challenge.aiforgood.itu.int/match/matchitem/80)
-- [56. # Network Traffic Scenario Prediction Challenge](AI_ML_5G_Challenge/2023/Challenge_3)
-- [57. # QoS Prediction Challenge ](AI_ML_5G_Challenge/2023/Challenge_3)
-- [58. Title Extraction in Lecture Slides Challenge](AI_ML_5G_Challenge/2023/Challenge_3)
+- [56. Network Traffic Scenario Prediction Challenge](https://zindi.africa/competitions/network-traffic-scenario-prediction-challenge)
+- [57. QoS Prediction Challenge ](https://zindi.africa/competitions/qos-prediction-challenge)
+- [58. Title Extraction in Lecture Slides Challenge](https://zindi.africa/competitions/title-extraction-in-lecture-slides-challenge)
 - [59. Network failure classification model using network digital twin ](https://challenge.aiforgood.itu.int/match/matchitem/84)
 - [60. Multi Modal V2V Beam Prediction Challenge 2023](https://challenge.aiforgood.itu.int/match/matchitem/90)
 - [61. 3D Location Estimation Using RSSI of Wireless LAN](https://challenge.aiforgood.itu.int/match/matchitem/89)
-- [62. Build-a-thon 2023](AI_ML_5G_Challenge/2023/Challenge_3)
+- [62. Build-a-thon 2023](https://www.itu.int/en/ITU-T/Workshops-and-Seminars/2023/1024/Documents/Session%202/Vishnu%20Ram.pdf)
 
 </details>
 
