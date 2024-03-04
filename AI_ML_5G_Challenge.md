@@ -59,7 +59,7 @@
 <details>
 <summary>2020</summary>
 
-- [1. 5G+AI (Smart Transportation)](https://wiki.lfaidata.foundation/display/ADLIK/2020+DNN+Inference+Optimization+Challenge)
+- [1. 5G+AI (Smart Transportation)](https://sites.google.com/view/iitd5g/challenge-problems/5g-ai-smart-transportation)
 - [2. 5G+AI+AR (Zhejiang Division)](AI_ML_5G_Challenge/2020/Challenge_2)
 - [3. Analysis on route information failure in IP core networks by NFV-based test environment](AI_ML_5G_Challenge/2020/Challenge_3)
 - [4. Compression of Deep Learning models](AI_ML_5G_Challenge/2020/Challenge_3)
