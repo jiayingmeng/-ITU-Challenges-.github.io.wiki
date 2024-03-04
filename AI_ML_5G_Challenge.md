@@ -1,9 +1,9 @@
 <details>
 <summary>2023</summary>
 
-- [50. AI/ML for 5G-Energy Consumption Modelling](https://itu.int)
-- [51. Depth Map Estimation in 6G mmWave systems](https://challenge.aiforgood.itu.int/match/matchitem/78?_ga=2.81299479.1487596929.1709559296-187393814.1709559295)
-- [52. Fault Impact Analysis: Towards Service-Oriented Network Operation & Maintenance](AI_ML_5G_Challenge/2023/Fault_Impact_Analysis_Towards_Service_Oriented_Network_Operation_and_Maintenance)
+- [50. AI/ML for 5G-Energy Consumption Modelling](https://aiforgood.itu.int/event/ai-ml-for-5g-energy-consumption-modelling/)
+- [51. Depth Map Estimation in 6G mmWave systems](https://aiforgood.itu.int/event/depth-map-estimation-in-6g-mmwave-systems/)
+- [52. Fault Impact Analysis: Towards Service-Oriented Network Operation & Maintenance](https://challenge.aiforgood.itu.int/match/matchitem/78)
 - [53. Graph Neural Networking Challenge 2023 - Creating a Network Digital Twin with Real Network Data](AI_ML_5G_Challenge/2023/Challenge_3)
 - [54. Intrusion and Vulnerability Detection in Software-Defined Networks (SDN)](AI_ML_5G_Challenge/2023/Challenge_3)
 - [55. Multi-environment automotive QoS prediction](AI_ML_5G_Challenge/2023/Challenge_3)
