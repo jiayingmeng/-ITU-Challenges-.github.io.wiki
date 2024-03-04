@@ -30,7 +30,7 @@
 - [43. Machine Learning for Throughput Prediction in Coordinated IEEE 802.11be Wi-Fi networks](https://challenge.aiforgood.itu.int/match/matchitem/66)
 - [44. Multi Modal Beam Prediction Challenge 2022: Towards Generalization](https://challenge.aiforgood.itu.int/match/matchitem/72)
 - [45. Network failure prediction on CNFs 5GC with Linux eBPF](https://challenge.aiforgood.itu.int/match/matchitem/64)
-- [46. Next-Gen WiFi Throughput Prediction Challenge](AI_ML_5G_Challenge/2022/Challenge_3)
+- [46. Next-Gen WiFi Throughput Prediction Challenge](https://zindi.africa/competitions/next-gen-wifi-throughput-prediction-challenge)
 - [47. Non-linear Power Amplifier Behavioral Modeling to achieve higher energy efficiency in 5G RAN](https://challenge.aiforgood.itu.int/match/matchitem/70)
 - [48. "Slidin' videos": Slide Transition Detection and Title Extraction in Lecture Videos](https://challenge.aiforgood.itu.int/match/matchitem/74)
 - [49. Synthetic Observability Data Generation using GANs](https://challenge.aiforgood.itu.int/match/matchitem/67)
